@@ -1,0 +1,264 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"windowMinWidth": 720,
+	"windowMinHeight": 620,
+	"windowMaxWidth": 720,
+	"windowMaxHeight": 620,
+	"rightMargin": 0,
+	"bottomMargin": 0,
+	"events": [
+		"onLoad"
+	],
+	"windowTitle": "モニタリング・改善措置記録",
+	"method": "method.4dm",
+	"destination": "detailScreen",
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"sectionTarget": {
+					"type": "text",
+					"top": 16,
+					"left": 20,
+					"width": 300,
+					"height": 20,
+					"fontWeight": "bold",
+					"text": "対象工程"
+				},
+				"lbHaccpPick": {
+					"type": "listbox",
+					"dataSource": "Form.haccpInfos",
+					"currentItemSource": "Form.currentHaccp",
+					"resizingMode": "legacy",
+					"top": 40,
+					"left": 20,
+					"width": 680,
+					"height": 110,
+					"columns": [
+						{
+							"name": "colProduct",
+							"dataSource": "This.product.productName",
+							"width": 160,
+							"minWidth": 100,
+							"truncateMode": "none",
+							"header": {
+								"name": "hdrProduct",
+								"text": "製品名"
+							},
+							"footer": {
+								"name": "ftrProduct",
+								"truncateMode": "none"
+							}
+						},
+						{
+							"name": "colProcess",
+							"dataSource": "This.process",
+							"width": 160,
+							"minWidth": 100,
+							"truncateMode": "none",
+							"header": {
+								"name": "hdrProcess",
+								"text": "工程"
+							},
+							"footer": {
+								"name": "ftrProcess",
+								"truncateMode": "none"
+							}
+						},
+						{
+							"name": "colCriteria",
+							"dataSource": "This.controlCriteria",
+							"width": 320,
+							"minWidth": 120,
+							"truncateMode": "none",
+							"header": {
+								"name": "hdrCriteria",
+								"text": "管理基準"
+							},
+							"footer": {
+								"name": "ftrCriteria",
+								"truncateMode": "none"
+							}
+						}
+					],
+					"listboxType": "collection"
+				},
+				"lblDate": {
+					"type": "text",
+					"top": 172,
+					"left": 20,
+					"width": 90,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": "日付:"
+				},
+				"inpDate": {
+					"type": "input",
+					"dataSource": "Form.entity.recordDate",
+					"dataSourceTypeHint": "date",
+					"top": 170,
+					"left": 120,
+					"width": 160,
+					"height": 24
+				},
+				"lblResult": {
+					"type": "text",
+					"top": 206,
+					"left": 20,
+					"width": 90,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": "結果:"
+				},
+				"ddResult": {
+					"type": "dropdown",
+					"choiceList": [
+						"適合",
+						"不適合"
+					],
+					"dataSource": "Form.entity.result",
+					"top": 204,
+					"left": 120,
+					"width": 160,
+					"height": 24
+				},
+				"lblDeviation": {
+					"type": "text",
+					"top": 242,
+					"left": 20,
+					"width": 90,
+					"height": 20,
+					"verticalAlign": "top",
+					"text": "逸脱内容:"
+				},
+				"inpDeviation": {
+					"type": "input",
+					"dataSource": "Form.entity.deviation",
+					"dataSourceTypeHint": "text",
+					"top": 240,
+					"left": 120,
+					"width": 580,
+					"height": 60,
+					"multiline": "automatic",
+					"wordwrap": "normal"
+				},
+				"lblActionContent": {
+					"type": "text",
+					"top": 314,
+					"left": 20,
+					"width": 90,
+					"height": 20,
+					"verticalAlign": "top",
+					"text": "措置内容:"
+				},
+				"inpActionContent": {
+					"type": "input",
+					"dataSource": "Form.entity.actionContent",
+					"dataSourceTypeHint": "text",
+					"top": 312,
+					"left": 120,
+					"width": 580,
+					"height": 60,
+					"multiline": "automatic",
+					"wordwrap": "normal"
+				},
+				"lblActionOwner": {
+					"type": "text",
+					"top": 388,
+					"left": 20,
+					"width": 90,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": "措置担当者:"
+				},
+				"inpActionOwner": {
+					"type": "input",
+					"dataSource": "Form.entity.actionOwner",
+					"dataSourceTypeHint": "text",
+					"top": 386,
+					"left": 120,
+					"width": 160,
+					"height": 24
+				},
+				"lblEvaluation": {
+					"type": "text",
+					"top": 388,
+					"left": 320,
+					"width": 90,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": "措置評価:"
+				},
+				"inpEvaluation": {
+					"type": "input",
+					"dataSource": "Form.entity.actionEvaluation",
+					"dataSourceTypeHint": "text",
+					"top": 386,
+					"left": 420,
+					"width": 280,
+					"height": 24
+				},
+				"lblManager": {
+					"type": "text",
+					"top": 422,
+					"left": 20,
+					"width": 90,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": "責任者名:"
+				},
+				"inpManager": {
+					"type": "input",
+					"dataSource": "Form.entity.manager",
+					"dataSourceTypeHint": "text",
+					"top": 420,
+					"left": 120,
+					"width": 160,
+					"height": 24
+				},
+				"auditText": {
+					"type": "input",
+					"dataSource": "Form.auditText",
+					"top": 462,
+					"left": 20,
+					"width": 680,
+					"height": 18,
+					"fontSize": 11,
+					"stroke": "#888888",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"borderStyle": "none",
+					"hideFocusRing": true,
+					"horizontalAlignment": "left"
+				},
+				"btnCancel": {
+					"type": "button",
+					"top": 560,
+					"left": 480,
+					"width": 110,
+					"height": 28,
+					"text": "キャンセル",
+					"action": "cancel"
+				},
+				"btnAccept": {
+					"type": "button",
+					"top": 560,
+					"left": 590,
+					"width": 110,
+					"height": 28,
+					"text": "確認",
+					"style": "regular",
+					"defaultButton": true,
+					"action": "accept"
+				}
+			}
+		}
+	]
+}

@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE base SYSTEM "http://www.4d.com/dtd/2007/base.dtd" >
+<base name="FMP_HACCPAdmin" uuid="B0000000000000000000000000000001" collation_locale="ja">
+	<schema name="DEFAULT_SCHEMA"/>
+	<table name="Products" uuid="A0010000000000000000000000000000" id="1">
+		<field name="ID" uuid="F0010001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1"/>
+		<field name="productNo" uuid="F0010002000000000000000000000000" type="10" limiting_length="32" unique="true" id="2">
+			<field_extra>
+				<comment format="text">製品番号</comment>
+			</field_extra>
+		</field>
+		<field name="productName" uuid="F0010003000000000000000000000000" type="14" id="3">
+			<field_extra>
+				<comment format="text">製品名</comment>
+			</field_extra>
+		</field>
+		<field name="createdAt" uuid="F0010004000000000000000000000000" type="8" id="4">
+			<field_extra>
+				<comment format="text">作成情報</comment>
+			</field_extra>
+		</field>
+		<field name="updatedAt" uuid="F0010005000000000000000000000000" type="8" id="5">
+			<field_extra>
+				<comment format="text">修正情報</comment>
+			</field_extra>
+		</field>
+		<field name="createdBy" uuid="F0010006000000000000000000000000" type="10" limiting_length="64" id="6">
+			<field_extra>
+				<comment format="text">作成者</comment>
+			</field_extra>
+		</field>
+		<field name="updatedBy" uuid="F0010007000000000000000000000000" type="10" limiting_length="64" id="7">
+			<field_extra>
+				<comment format="text">修正者</comment>
+			</field_extra>
+		</field>
+		<primary_key field_name="ID" field_uuid="F0010001000000000000000000000000"/>
+		<table_extra>
+			<comment format="text">製造商品</comment>
+		</table_extra>
+	</table>
+	<table name="HACCPInfos" uuid="A0020000000000000000000000000000" id="2">
+		<field name="ID" uuid="F0020001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1"/>
+		<field name="productID" uuid="F0020002000000000000000000000000" type="4" id="2">
+			<field_extra>
+				<comment format="text">製品</comment>
+			</field_extra>
+		</field>
+		<field name="process" uuid="F0020003000000000000000000000000" type="14" id="3">
+			<field_extra>
+				<comment format="text">工程</comment>
+			</field_extra>
+		</field>
+		<field name="hazard" uuid="F0020004000000000000000000000000" type="14" id="4">
+			<field_extra>
+				<comment format="text">危害要因</comment>
+			</field_extra>
+		</field>
+		<field name="occurrenceFactor" uuid="F0020005000000000000000000000000" type="14" id="5">
+			<field_extra>
+				<comment format="text">発生要因</comment>
+			</field_extra>
+		</field>
+		<field name="controlMeasure" uuid="F0020006000000000000000000000000" type="14" id="6">
+			<field_extra>
+				<comment format="text">管理手段</comment>
+			</field_extra>
+		</field>
+		<field name="controlCriteria" uuid="F0020007000000000000000000000000" type="14" id="7">
+			<field_extra>
+				<comment format="text">管理基準</comment>
+			</field_extra>
+		</field>
+		<field name="monitoringMethod" uuid="F0020008000000000000000000000000" type="14" id="8">
+			<field_extra>
+				<comment format="text">モニタリング方法</comment>
+			</field_extra>
+		</field>
+		<field name="monitor" uuid="F0020009000000000000000000000000" type="10" limiting_length="64" id="9">
+			<field_extra>
+				<comment format="text">モニタリング者</comment>
+			</field_extra>
+		</field>
+		<field name="nonconformityCause" uuid="F002000A000000000000000000000000" type="14" id="10">
+			<field_extra>
+				<comment format="text">不適合の原因</comment>
+			</field_extra>
+		</field>
+		<field name="createdAt" uuid="F002000B000000000000000000000000" type="8" id="11"/>
+		<field name="updatedAt" uuid="F002000C000000000000000000000000" type="8" id="12"/>
+		<field name="createdBy" uuid="F002000D000000000000000000000000" type="10" limiting_length="64" id="13"/>
+		<field name="updatedBy" uuid="F002000E000000000000000000000000" type="10" limiting_length="64" id="14"/>
+		<primary_key field_name="ID" field_uuid="F0020001000000000000000000000000"/>
+		<table_extra>
+			<comment format="text">製品情報（HACCP）</comment>
+		</table_extra>
+	</table>
+	<table name="CorrectiveActions" uuid="A0030000000000000000000000000000" id="3">
+		<field name="ID" uuid="F0030001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1"/>
+		<field name="haccpInfoID" uuid="F0030002000000000000000000000000" type="4" id="2"/>
+		<field name="actionName" uuid="F0030003000000000000000000000000" type="14" id="3">
+			<field_extra>
+				<comment format="text">改善措置</comment>
+			</field_extra>
+		</field>
+		<field name="actionContent" uuid="F0030004000000000000000000000000" type="14" id="4">
+			<field_extra>
+				<comment format="text">措置内容</comment>
+			</field_extra>
+		</field>
+		<field name="owner" uuid="F0030005000000000000000000000000" type="10" limiting_length="64" id="5">
+			<field_extra>
+				<comment format="text">担当者</comment>
+			</field_extra>
+		</field>
+		<field name="manager" uuid="F0030006000000000000000000000000" type="10" limiting_length="64" id="6">
+			<field_extra>
+				<comment format="text">責任者</comment>
+			</field_extra>
+		</field>
+		<field name="createdAt" uuid="F0030007000000000000000000000000" type="8" id="7"/>
+		<field name="updatedAt" uuid="F0030008000000000000000000000000" type="8" id="8"/>
+		<field name="createdBy" uuid="F0030009000000000000000000000000" type="10" limiting_length="64" id="9"/>
+		<field name="updatedBy" uuid="F003000A000000000000000000000000" type="10" limiting_length="64" id="10"/>
+		<primary_key field_name="ID" field_uuid="F0030001000000000000000000000000"/>
+		<table_extra>
+			<comment format="text">改善措置</comment>
+		</table_extra>
+	</table>
+	<table name="MonitoringRecords" uuid="A0040000000000000000000000000000" id="4">
+		<field name="ID" uuid="F0040001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1"/>
+		<field name="haccpInfoID" uuid="F0040002000000000000000000000000" type="4" id="2"/>
+		<field name="recordDate" uuid="F0040003000000000000000000000000" type="8" id="3">
+			<field_extra>
+				<comment format="text">日付</comment>
+			</field_extra>
+		</field>
+		<field name="deviation" uuid="F0040004000000000000000000000000" type="14" id="4">
+			<field_extra>
+				<comment format="text">逸脱内容</comment>
+			</field_extra>
+		</field>
+		<field name="actionContent" uuid="F0040005000000000000000000000000" type="14" id="5">
+			<field_extra>
+				<comment format="text">措置内容</comment>
+			</field_extra>
+		</field>
+		<field name="actionOwner" uuid="F0040006000000000000000000000000" type="10" limiting_length="64" id="6">
+			<field_extra>
+				<comment format="text">措置担当者</comment>
+			</field_extra>
+		</field>
+		<field name="actionEvaluation" uuid="F0040007000000000000000000000000" type="14" id="7">
+			<field_extra>
+				<comment format="text">措置評価</comment>
+			</field_extra>
+		</field>
+		<field name="manager" uuid="F0040008000000000000000000000000" type="10" limiting_length="64" id="8">
+			<field_extra>
+				<comment format="text">責任者名</comment>
+			</field_extra>
+		</field>
+		<field name="result" uuid="F0040009000000000000000000000000" type="10" limiting_length="16" id="9">
+			<field_extra>
+				<comment format="text">結果（適合／不適合）</comment>
+			</field_extra>
+		</field>
+		<field name="createdAt" uuid="F004000A000000000000000000000000" type="8" id="10"/>
+		<field name="updatedAt" uuid="F004000B000000000000000000000000" type="8" id="11"/>
+		<field name="createdBy" uuid="F004000C000000000000000000000000" type="10" limiting_length="64" id="12"/>
+		<field name="updatedBy" uuid="F004000D000000000000000000000000" type="10" limiting_length="64" id="13"/>
+		<primary_key field_name="ID" field_uuid="F0040001000000000000000000000000"/>
+		<table_extra>
+			<comment format="text">改善措置記録</comment>
+		</table_extra>
+	</table>
+	<relation uuid="D0010001000000000000000000000000" name_Nto1="product" name_1toN="haccpInfos" state="1" integrity="reject">
+		<related_field kind="source">
+			<field_ref uuid="F0020002000000000000000000000000" name="productID">
+				<table_ref uuid="A0020000000000000000000000000000" name="HACCPInfos"/>
+			</field_ref>
+		</related_field>
+		<related_field kind="destination">
+			<field_ref uuid="F0010001000000000000000000000000" name="ID">
+				<table_ref uuid="A0010000000000000000000000000000" name="Products"/>
+			</field_ref>
+		</related_field>
+	</relation>
+	<relation uuid="D0010002000000000000000000000000" name_Nto1="haccpInfo" name_1toN="correctiveActions" state="1" integrity="delete">
+		<related_field kind="source">
+			<field_ref uuid="F0030002000000000000000000000000" name="haccpInfoID">
+				<table_ref uuid="A0030000000000000000000000000000" name="CorrectiveActions"/>
+			</field_ref>
+		</related_field>
+		<related_field kind="destination">
+			<field_ref uuid="F0020001000000000000000000000000" name="ID">
+				<table_ref uuid="A0020000000000000000000000000000" name="HACCPInfos"/>
+			</field_ref>
+		</related_field>
+	</relation>
+	<relation uuid="D0010003000000000000000000000000" name_Nto1="haccpInfo" name_1toN="monitoringRecords" state="1" integrity="delete">
+		<related_field kind="source">
+			<field_ref uuid="F0040002000000000000000000000000" name="haccpInfoID">
+				<table_ref uuid="A0040000000000000000000000000000" name="MonitoringRecords"/>
+			</field_ref>
+		</related_field>
+		<related_field kind="destination">
+			<field_ref uuid="F0020001000000000000000000000000" name="ID">
+				<table_ref uuid="A0020000000000000000000000000000" name="HACCPInfos"/>
+			</field_ref>
+		</related_field>
+	</relation>
+	<index kind="regular" unique_keys="true" uuid="C0010001000000000000000000000000" type="7">
+		<field_ref uuid="F0010001000000000000000000000000" name="ID">
+			<table_ref uuid="A0010000000000000000000000000000" name="Products"/>
+		</field_ref>
+	</index>
+	<index kind="regular" unique_keys="true" name="Products_productNo" uuid="C0010002000000000000000000000000" type="7">
+		<field_ref uuid="F0010002000000000000000000000000" name="productNo">
+			<table_ref uuid="A0010000000000000000000000000000" name="Products"/>
+		</field_ref>
+	</index>
+	<index kind="regular" unique_keys="true" uuid="C0020001000000000000000000000000" type="7">
+		<field_ref uuid="F0020001000000000000000000000000" name="ID">
+			<table_ref uuid="A0020000000000000000000000000000" name="HACCPInfos"/>
+		</field_ref>
+	</index>
+	<index kind="regular" name="HACCPInfos_productID" uuid="C0020002000000000000000000000000" type="3">
+		<field_ref uuid="F0020002000000000000000000000000" name="productID">
+			<table_ref uuid="A0020000000000000000000000000000" name="HACCPInfos"/>
+		</field_ref>
+	</index>
+	<index kind="regular" unique_keys="true" uuid="C0030001000000000000000000000000" type="7">
+		<field_ref uuid="F0030001000000000000000000000000" name="ID">
+			<table_ref uuid="A0030000000000000000000000000000" name="CorrectiveActions"/>
+		</field_ref>
+	</index>
+	<index kind="regular" name="CorrectiveActions_haccpInfoID" uuid="C0030002000000000000000000000000" type="3">
+		<field_ref uuid="F0030002000000000000000000000000" name="haccpInfoID">
+			<table_ref uuid="A0030000000000000000000000000000" name="CorrectiveActions"/>
+		</field_ref>
+	</index>
+	<index kind="regular" unique_keys="true" uuid="C0040001000000000000000000000000" type="7">
+		<field_ref uuid="F0040001000000000000000000000000" name="ID">
+			<table_ref uuid="A0040000000000000000000000000000" name="MonitoringRecords"/>
+		</field_ref>
+	</index>
+	<index kind="regular" name="MonitoringRecords_haccpInfoID" uuid="C0040002000000000000000000000000" type="3">
+		<field_ref uuid="F0040002000000000000000000000000" name="haccpInfoID">
+			<table_ref uuid="A0040000000000000000000000000000" name="MonitoringRecords"/>
+		</field_ref>
+	</index>
+	<base_extra>
+		<journal_file journal_file_enabled="true"/>
+	</base_extra>
+</base>

@@ -1,0 +1,330 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"windowMinWidth": 760,
+	"windowMinHeight": 600,
+	"windowMaxWidth": 760,
+	"windowMaxHeight": 600,
+	"rightMargin": 0,
+	"bottomMargin": 0,
+	"events": [
+		"onLoad"
+	],
+	"windowTitle": "HACCP情報",
+	"method": "method.4dm",
+	"destination": "detailScreen",
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"lblProcess": {
+					"type": "text",
+					"top": 22,
+					"left": 20,
+					"width": 100,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": "工程:"
+				},
+				"inpProcess": {
+					"type": "input",
+					"dataSource": "Form.entity.process",
+					"dataSourceTypeHint": "text",
+					"top": 20,
+					"left": 130,
+					"width": 240,
+					"height": 24
+				},
+				"lblHazard": {
+					"type": "text",
+					"top": 56,
+					"left": 20,
+					"width": 100,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": "危害要因:"
+				},
+				"inpHazard": {
+					"type": "input",
+					"dataSource": "Form.entity.hazard",
+					"dataSourceTypeHint": "text",
+					"top": 54,
+					"left": 130,
+					"width": 240,
+					"height": 24
+				},
+				"lblOccurrence": {
+					"type": "text",
+					"top": 90,
+					"left": 20,
+					"width": 100,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": "発生要因:"
+				},
+				"inpOccurrence": {
+					"type": "input",
+					"dataSource": "Form.entity.occurrenceFactor",
+					"dataSourceTypeHint": "text",
+					"top": 88,
+					"left": 130,
+					"width": 240,
+					"height": 24
+				},
+				"lblControlMeasure": {
+					"type": "text",
+					"top": 124,
+					"left": 20,
+					"width": 100,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": "管理手段:"
+				},
+				"inpControlMeasure": {
+					"type": "input",
+					"dataSource": "Form.entity.controlMeasure",
+					"dataSourceTypeHint": "text",
+					"top": 122,
+					"left": 130,
+					"width": 240,
+					"height": 24
+				},
+				"lblCriteria": {
+					"type": "text",
+					"top": 22,
+					"left": 400,
+					"width": 100,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": "管理基準:"
+				},
+				"inpCriteria": {
+					"type": "input",
+					"dataSource": "Form.entity.controlCriteria",
+					"dataSourceTypeHint": "text",
+					"top": 20,
+					"left": 510,
+					"width": 230,
+					"height": 24
+				},
+				"lblMonitoringMethod": {
+					"type": "text",
+					"top": 56,
+					"left": 400,
+					"width": 100,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": "モニタリング方法:"
+				},
+				"inpMonitoringMethod": {
+					"type": "input",
+					"dataSource": "Form.entity.monitoringMethod",
+					"dataSourceTypeHint": "text",
+					"top": 54,
+					"left": 510,
+					"width": 230,
+					"height": 24
+				},
+				"lblMonitor": {
+					"type": "text",
+					"top": 90,
+					"left": 400,
+					"width": 100,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": "モニタリング者:"
+				},
+				"inpMonitor": {
+					"type": "input",
+					"dataSource": "Form.entity.monitor",
+					"dataSourceTypeHint": "text",
+					"top": 88,
+					"left": 510,
+					"width": 230,
+					"height": 24
+				},
+				"lblNonconformity": {
+					"type": "text",
+					"top": 124,
+					"left": 400,
+					"width": 100,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": "不適合の原因:"
+				},
+				"inpNonconformity": {
+					"type": "input",
+					"dataSource": "Form.entity.nonconformityCause",
+					"dataSourceTypeHint": "text",
+					"top": 122,
+					"left": 510,
+					"width": 230,
+					"height": 24
+				},
+				"sectionActions": {
+					"type": "text",
+					"top": 166,
+					"left": 20,
+					"width": 300,
+					"height": 20,
+					"fontWeight": "bold",
+					"text": "改善措置"
+				},
+				"lbActions": {
+					"type": "listbox",
+					"dataSource": "Form.entity.correctiveActions",
+					"currentItemSource": "Form.currentAction",
+					"resizingMode": "legacy",
+					"top": 190,
+					"left": 20,
+					"width": 720,
+					"height": 260,
+					"method": "ObjectMethods/lbActions.4dm",
+					"events": [
+						"onDoubleClick"
+					],
+					"columns": [
+						{
+							"name": "colActionName",
+							"dataSource": "This.actionName",
+							"width": 160,
+							"minWidth": 100,
+							"truncateMode": "none",
+							"header": {
+								"name": "hdrActionName",
+								"text": "改善措置"
+							},
+							"footer": {
+								"name": "ftrActionName",
+								"truncateMode": "none"
+							}
+						},
+						{
+							"name": "colActionContent",
+							"dataSource": "This.actionContent",
+							"width": 280,
+							"minWidth": 120,
+							"truncateMode": "none",
+							"header": {
+								"name": "hdrActionContent",
+								"text": "措置内容"
+							},
+							"footer": {
+								"name": "ftrActionContent",
+								"truncateMode": "none"
+							}
+						},
+						{
+							"name": "colOwner",
+							"dataSource": "This.owner",
+							"width": 110,
+							"minWidth": 80,
+							"truncateMode": "none",
+							"header": {
+								"name": "hdrOwner",
+								"text": "担当者"
+							},
+							"footer": {
+								"name": "ftrOwner",
+								"truncateMode": "none"
+							}
+						},
+						{
+							"name": "colManager",
+							"dataSource": "This.manager",
+							"width": 110,
+							"minWidth": 80,
+							"truncateMode": "none",
+							"header": {
+								"name": "hdrManager",
+								"text": "責任者"
+							},
+							"footer": {
+								"name": "ftrManager",
+								"truncateMode": "none"
+							}
+						}
+					],
+					"listboxType": "collection"
+				},
+				"btnAddAction": {
+					"type": "button",
+					"top": 458,
+					"left": 20,
+					"width": 100,
+					"height": 28,
+					"text": "追加",
+					"method": "ObjectMethods/btnAddAction.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"btnEditAction": {
+					"type": "button",
+					"top": 458,
+					"left": 128,
+					"width": 100,
+					"height": 28,
+					"text": "編集",
+					"method": "ObjectMethods/btnEditAction.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"btnDeleteAction": {
+					"type": "button",
+					"top": 458,
+					"left": 236,
+					"width": 100,
+					"height": 28,
+					"text": "削除",
+					"method": "ObjectMethods/btnDeleteAction.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"auditText": {
+					"type": "input",
+					"dataSource": "Form.auditText",
+					"top": 500,
+					"left": 20,
+					"width": 720,
+					"height": 18,
+					"fontSize": 11,
+					"stroke": "#888888",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"borderStyle": "none",
+					"hideFocusRing": true,
+					"horizontalAlignment": "left"
+				},
+				"btnCancel": {
+					"type": "button",
+					"top": 548,
+					"left": 520,
+					"width": 110,
+					"height": 28,
+					"text": "キャンセル",
+					"action": "cancel"
+				},
+				"btnAccept": {
+					"type": "button",
+					"top": 548,
+					"left": 630,
+					"width": 110,
+					"height": 28,
+					"text": "確認",
+					"style": "regular",
+					"defaultButton": true,
+					"action": "accept"
+				}
+			}
+		}
+	]
+}

@@ -1,0 +1,264 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"windowMinWidth": 595,
+	"windowMinHeight": 842,
+	"windowMaxWidth": 595,
+	"windowMaxHeight": 842,
+	"rightMargin": 0,
+	"bottomMargin": 0,
+	"events": ["onLoad"],
+	"destination": "detailPrinter",
+	"pages": [
+		{ "objects": {} },
+		{
+			"objects": {
+				"printTitle": {
+					"type": "text",
+					"top": 40,
+					"left": 40,
+					"width": 515,
+					"height": 28,
+					"fontSize": 18,
+					"fontWeight": "bold",
+					"horizontalAlignment": "center",
+					"text": "改善措置記録"
+				},
+				"headRule": {
+					"type": "line",
+					"top": 76,
+					"left": 40,
+					"width": 515,
+					"height": 0,
+					"stroke": "#333333"
+				},
+				"lblDate": {
+					"type": "text",
+					"top": 96,
+					"left": 40,
+					"width": 110,
+					"height": 18,
+					"verticalAlign": "middle",
+					"fontWeight": "bold",
+					"text": "日付:"
+				},
+				"valDate": {
+					"type": "input",
+					"dataSource": "[MonitoringRecords]recordDate",
+					"dataSourceTypeHint": "date",
+					"enterable": false,
+					"top": 94,
+					"left": 160,
+					"width": 200,
+					"height": 20,
+					"hideFocusRing": true
+				},
+				"lblProcess": {
+					"type": "text",
+					"top": 124,
+					"left": 40,
+					"width": 110,
+					"height": 18,
+					"verticalAlign": "middle",
+					"fontWeight": "bold",
+					"text": "工程:"
+				},
+				"valProcess": {
+					"type": "input",
+					"dataSource": "[HACCPInfos]process",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"top": 122,
+					"left": 160,
+					"width": 395,
+					"height": 20,
+					"hideFocusRing": true
+				},
+				"lblCriteria": {
+					"type": "text",
+					"top": 152,
+					"left": 40,
+					"width": 110,
+					"height": 18,
+					"verticalAlign": "middle",
+					"fontWeight": "bold",
+					"text": "管理基準:"
+				},
+				"valCriteria": {
+					"type": "input",
+					"dataSource": "[HACCPInfos]controlCriteria",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"top": 150,
+					"left": 160,
+					"width": 395,
+					"height": 20,
+					"hideFocusRing": true
+				},
+				"lblMethod": {
+					"type": "text",
+					"top": 180,
+					"left": 40,
+					"width": 110,
+					"height": 18,
+					"verticalAlign": "middle",
+					"fontWeight": "bold",
+					"text": "方法:"
+				},
+				"valMethod": {
+					"type": "input",
+					"dataSource": "[HACCPInfos]monitoringMethod",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"top": 178,
+					"left": 160,
+					"width": 395,
+					"height": 20,
+					"hideFocusRing": true
+				},
+				"lblDeviation": {
+					"type": "text",
+					"top": 216,
+					"left": 40,
+					"width": 110,
+					"height": 18,
+					"verticalAlign": "top",
+					"fontWeight": "bold",
+					"text": "逸脱内容:"
+				},
+				"valDeviation": {
+					"type": "input",
+					"dataSource": "[MonitoringRecords]deviation",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"top": 214,
+					"left": 160,
+					"width": 395,
+					"height": 72,
+					"multiline": "automatic",
+					"wordwrap": "normal",
+					"hideFocusRing": true
+				},
+				"lblActionContent": {
+					"type": "text",
+					"top": 300,
+					"left": 40,
+					"width": 110,
+					"height": 18,
+					"verticalAlign": "top",
+					"fontWeight": "bold",
+					"text": "措置内容:"
+				},
+				"valActionContent": {
+					"type": "input",
+					"dataSource": "[MonitoringRecords]actionContent",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"top": 298,
+					"left": 160,
+					"width": 395,
+					"height": 72,
+					"multiline": "automatic",
+					"wordwrap": "normal",
+					"hideFocusRing": true
+				},
+				"lblActionOwner": {
+					"type": "text",
+					"top": 386,
+					"left": 40,
+					"width": 110,
+					"height": 18,
+					"verticalAlign": "middle",
+					"fontWeight": "bold",
+					"text": "措置担当者:"
+				},
+				"valActionOwner": {
+					"type": "input",
+					"dataSource": "[MonitoringRecords]actionOwner",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"top": 384,
+					"left": 160,
+					"width": 200,
+					"height": 20,
+					"hideFocusRing": true
+				},
+				"lblEvaluation": {
+					"type": "text",
+					"top": 416,
+					"left": 40,
+					"width": 110,
+					"height": 18,
+					"verticalAlign": "middle",
+					"fontWeight": "bold",
+					"text": "措置評価:"
+				},
+				"valEvaluation": {
+					"type": "input",
+					"dataSource": "[MonitoringRecords]actionEvaluation",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"top": 414,
+					"left": 160,
+					"width": 395,
+					"height": 20,
+					"hideFocusRing": true
+				},
+				"lblManager": {
+					"type": "text",
+					"top": 446,
+					"left": 40,
+					"width": 110,
+					"height": 18,
+					"verticalAlign": "middle",
+					"fontWeight": "bold",
+					"text": "責任者名:"
+				},
+				"valManager": {
+					"type": "input",
+					"dataSource": "[MonitoringRecords]manager",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"top": 444,
+					"left": 160,
+					"width": 200,
+					"height": 20,
+					"hideFocusRing": true
+				},
+				"lblResult": {
+					"type": "text",
+					"top": 476,
+					"left": 40,
+					"width": 110,
+					"height": 18,
+					"verticalAlign": "middle",
+					"fontWeight": "bold",
+					"text": "結果:"
+				},
+				"valResult": {
+					"type": "input",
+					"dataSource": "[MonitoringRecords]result",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"top": 474,
+					"left": 160,
+					"width": 200,
+					"height": 20,
+					"hideFocusRing": true
+				},
+				"footRule": {
+					"type": "line",
+					"top": 800,
+					"left": 40,
+					"width": 515,
+					"height": 0,
+					"stroke": "#333333"
+				}
+			}
+		}
+	]
+}
