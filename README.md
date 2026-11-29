@@ -22,7 +22,7 @@ Claris FileMaker のサンプルアプリ「HACCP管理」を 4D に移植した
 ### はじめかた
 
 1. 4D 21.2 LTS 以降で `Project/FMP_HACCPAdmin.4DProject` を開きます（21.2 LTS build 21.100691 で動作確認済み）。
-2. 初回起動時に `Data/` が作成され、架空のサンプルデータ（製品「炭酸飲料水」、HACCP 情報 3 件、改善措置 4 件、モニタリング記録 2 件）が自動登録されます。データは日本語の架空データです。
+2. 初回起動時に `Data/` が作成され、サンプルデータ（製品 4 件、HACCP 情報 7 件、改善措置 21 件、モニタリング記録 6 件）が自動登録されます。データは元の FileMaker サンプルと同じ日本語データです。
 3. 起動すると「HACCP管理」ホームウィンドウが開きます。
 
 ### デモの進めかた
@@ -68,7 +68,7 @@ A 4D port of the Claris FileMaker sample app "HACCP管理" (HACCP administration
 ### Getting started
 
 1. Open `Project/FMP_HACCPAdmin.4DProject` in 4D.
-2. On first launch the data file is created and fictitious sample data is seeded automatically (1 product, 3 HACCP rows, 4 corrective actions, 2 monitoring records, all in Japanese).
+2. On first launch the data file is created and sample data is seeded automatically (4 products, 7 HACCP rows, 21 corrective actions, 6 monitoring records, all in Japanese).
 3. The "HACCP管理" home window opens.
 
 ### Running the demo
@@ -87,7 +87,7 @@ A 4D port of the Claris FileMaker sample app "HACCP管理" (HACCP administration
 ### Points of interest
 
 * `Project/Sources/catalog.4DCatalog` -- tables, relations and integrity rules
-* `Project/Sources/Methods/GenerateSampleData.4dm` -- the fictitious data set
+* `Project/Sources/Methods/GenerateSampleData.4dm` -- the sample data set (mirrors the original FileMaker sample data)
 * `Project/Sources/Methods/StampAudit.4dm` -- created/updated stamping
 * `Project/Sources/TableForms/4/Print/form.4DForm` -- the A4 report layout
 
@@ -110,17 +110,19 @@ Ported from the Claris FileMaker sample "HACCP管理" (hdi2/0144). Mapping decis
 | 製造商品 | `Products` | product number unique |
 | 製品情報（HACCP） | `HACCPInfos` | 8 hazard-analysis fields |
 | 改善措置 | `CorrectiveActions` | cascade-deleted with its HACCP row |
-| 改善措置記録 | `MonitoringRecords` | 結果 is a 2-value dropdown (適合/不適合) |
+| 改善措置記録 | `MonitoringRecords` | 結果（モニタリング結果）is free text: measurement values plus a pass/fail judgement |
 | 年/月/日 + 午前/午後 timestamps | `Date` fields | time of day dropped |
 
 * Table/field identifiers are English for ORDA/LSP reliability; UI text and data are Japanese literals (no XLIFF) -- this demo targets a Japanese audience.
-* The original FileMaker layouts were reconstructed from extracted strings and screenshots; FileMaker is not installed on the porting machine.
+* The original FileMaker layouts and sample data were extracted from the `.fmp12` file with [fmptools](https://github.com/evanmiller/fmptools) (`fmp2json`), which dumps every table's columns and records as JSON; the seeded data in `GenerateSampleData` mirrors it. FileMaker itself is not installed on the porting machine.
+* The original records carry full timestamps (年/月/日 + 午前/午後); the port stores dates only (`createdAt`/`updatedAt`/`recordDate`).
 
 ## References
 
 * [4D ORDA -- Entity selections](https://developer.4d.com/docs/ORDA/entitySelectionClass)
 * [4D -- PRINT SELECTION](https://developer.4d.com/docs/commands/print-selection)
 * [4D -- SET PRINT OPTION](https://developer.4d.com/docs/commands/set-print-option)
+* [fmptools](https://github.com/evanmiller/fmptools) -- used to extract the original FileMaker schema and sample data
 
 ## Screenshots
 

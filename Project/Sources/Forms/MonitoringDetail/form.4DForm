@@ -117,17 +117,16 @@
 					"verticalAlign": "middle",
 					"text": "結果:"
 				},
-				"ddResult": {
-					"type": "dropdown",
-					"choiceList": [
-						"適合",
-						"不適合"
-					],
+				"inpResult": {
+					"type": "input",
 					"dataSource": "Form.entity.result",
-					"top": 204,
+					"dataSourceTypeHint": "text",
+					"top": 202,
 					"left": 120,
-					"width": 160,
-					"height": 24
+					"width": 580,
+					"height": 34,
+					"multiline": "automatic",
+					"wordwrap": "normal"
 				},
 				"lblDeviation": {
 					"type": "text",

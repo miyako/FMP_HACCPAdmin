@@ -160,9 +160,9 @@
 				<comment format="text">責任者名</comment>
 			</field_extra>
 		</field>
-		<field name="result" uuid="F0040009000000000000000000000000" type="10" limiting_length="16" id="9">
+		<field name="result" uuid="F0040009000000000000000000000000" type="14" id="9">
 			<field_extra>
-				<comment format="text">結果（適合／不適合）</comment>
+				<comment format="text">結果（測定値と判定）</comment>
 			</field_extra>
 		</field>
 		<field name="createdAt" uuid="F004000A000000000000000000000000" type="8" id="10"/>
