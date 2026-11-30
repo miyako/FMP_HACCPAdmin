@@ -93,10 +93,11 @@ A 4D port of the Claris FileMaker sample app "HACCP管理" (HACCP administration
 
 ### Printing
 
-The 印刷(PDF) button writes a PDF per monitoring record with the `Print` table form. Two details keep it working:
+The 印刷(PDF) button writes a PDF per monitoring record with the `Print` table form. Three details keep it working:
 
-* The form declares `markerHeader: 0` / `markerBody: 842` (print-area markers). Without them the detail area has zero height and every print path (`PRINT SELECTION`, `Print form`, 4D's bundled `print_form_to_file`) silently emits blank pages -- `Print form` returning 0 is the tell.
-* `PRINT SELECTION(…; *)` suppresses the print dialog because the PDF destination is already set with `SET PRINT OPTION(Destination option; 3; path)`; the destination must be set *before* `OPEN PRINTING JOB`, and since 20 R4 the spooler writes the file asynchronously after `CLOSE PRINTING JOB`, so the method waits for it to appear.
+* The form is 760 pt tall with `markerHeader: 0` / `markerBody: 760`. Without markers the detail area has zero height and every print path (`PRINT SELECTION`, `Print form`, 4D's bundled `print_form_to_file`) silently emits blank pages -- `Print form` returning 0 is the tell. But the form must also be *shorter* than the paper: the print engine offsets the form ~18 pt from the page top and breaks pages at the printable boundary, so an 842 pt (full A4) form pushes its bottom content onto a spill page and adds a blank trailing page to every record.
+* Labels are 160 pt wide so the longest French strings ("Méthode de surveillance") fit on one line; narrower labels word-wrap and get clipped to their first word at 18 pt height.
+* `PRINT SELECTION(…; *)` suppresses the print dialog because the PDF destination is already set with `SET PRINT OPTION(Destination option; 3; path)`; the destination must be set *before* `OPEN PRINTING JOB`, the path is a platform path (`Document`) so the later `File(path; fk platform path)` must declare the type, and since 20 R4 the spooler writes the file asynchronously after `CLOSE PRINTING JOB`, so the method waits for it to appear.
 
 ### Rebuilding the data
 
