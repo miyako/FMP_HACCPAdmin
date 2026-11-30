@@ -3,8 +3,8 @@
 	<file datatype="plaintext" original="messages" source-language="en" target-language="en">
 		<body>
 			<trans-unit id="App_Title" resname="App_Title">
-				<source>HACCP管理</source>
-				<target>HACCP管理</target>
+				<source>HACCP Management</source>
+				<target>HACCP Management</target>
 			</trans-unit>
 			<trans-unit id="Home_Login" resname="Home_Login">
 				<source>Login: admin</source>

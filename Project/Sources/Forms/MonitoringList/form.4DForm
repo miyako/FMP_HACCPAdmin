@@ -27,18 +27,18 @@
           "type": "input",
           "dataSource": "Form.searchText",
           "dataSourceTypeHint": "text",
-          "top": 18,
-          "left": 360,
-          "width": 170,
+          "top": 46,
+          "left": 20,
+          "width": 240,
           "height": 24,
           "placeholder": ":xliff:Search_Records"
         },
         "btnSearch": {
           "type": "button",
-          "top": 16,
-          "left": 536,
-          "width": 84,
-          "height": 24,
+          "top": 44,
+          "left": 268,
+          "width": 90,
+          "height": 28,
           "text": ":xliff:Button_Search",
           "method": "ObjectMethods/btnSearch.4dm",
           "events": [
@@ -47,10 +47,10 @@
         },
         "btnShowAll": {
           "type": "button",
-          "top": 16,
-          "left": 624,
-          "width": 84,
-          "height": 24,
+          "top": 44,
+          "left": 366,
+          "width": 110,
+          "height": 28,
           "text": ":xliff:Button_ShowAll",
           "method": "ObjectMethods/btnShowAll.4dm",
           "events": [
@@ -62,10 +62,10 @@
           "dataSource": "Form.records",
           "currentItemSource": "Form.currentRecord",
           "resizingMode": "legacy",
-          "top": 52,
+          "top": 84,
           "left": 20,
           "width": 680,
-          "height": 300,
+          "height": 268,
           "method": "ObjectMethods/lbRecords.4dm",
           "events": [
             "onDoubleClick"
@@ -174,7 +174,7 @@
           "type": "button",
           "top": 364,
           "left": 344,
-          "width": 100,
+          "width": 110,
           "height": 28,
           "text": ":xliff:Button_Print",
           "method": "ObjectMethods/btnPrint.4dm",
@@ -211,7 +211,7 @@
           "class": "header",
           "top": 14,
           "left": 20,
-          "width": 300,
+          "width": 400,
           "height": 24,
           "text": ":xliff:Title_Monitoring"
         }

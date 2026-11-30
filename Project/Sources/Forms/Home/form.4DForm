@@ -233,7 +233,7 @@
         },
         "btnClose": {
           "type": "button",
-          "top": 314,
+          "top": 312,
           "left": 20,
           "width": 100,
           "height": 28,
@@ -246,7 +246,7 @@
         "statusText": {
           "type": "input",
           "class": "status",
-          "top": 318,
+          "top": 316,
           "left": 130,
           "width": 330,
           "height": 20,
