@@ -3,23 +3,22 @@ If (FORM Event.code=On Clicked)
 	var $status : Object
 
 	If (Form.currentProduct=Null)
-		ALERT("製品を選択してください。")
+		ALERT(Localized string("Alert_SelectProduct"))
 		return
 	End if
 
 	If (Form.currentProduct.haccpInfos.length>0)
-		ALERT("この製品にはHACCP情報が登録されているため削除できません。先にHACCP情報を削除してください。")
+		ALERT(Localized string("Alert_ProductHasHaccp"))
 		return
 	End if
 
-	If (Not(CONFIRM("この製品を削除しますか？"; "削除する")))
-		return
-	End if
-
-	$status:=Form.currentProduct.drop()
-	If ($status.success)
-		LoadProducts(Form.searchText)
-	Else
-		ALERT("削除に失敗しました: "+$status.errors[0].message)
+	CONFIRM(Localized string("Confirm_DeleteProduct"); Localized string("Button_Delete"))
+	If (OK=1)
+		$status:=Form.currentProduct.drop()
+		If ($status.success)
+			LoadProducts(Form.searchText)
+		Else
+			ALERT(Localized string("Alert_DeleteFailed")+$status.errors[0].message)
+		End if
 	End if
 End if

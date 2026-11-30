@@ -1,0 +1,401 @@
+{
+  "_languages": [
+    "en",
+    "ja",
+    "fr"
+  ],
+  "messages": [
+    [
+      "App_Title",
+      "HACCP管理",
+      "HACCP管理",
+      "HACCP管理"
+    ],
+    [
+      "Home_Login",
+      "Login: admin",
+      "ログイン: admin",
+      "Connexion : admin"
+    ],
+    [
+      "Home_CardProducts_Desc",
+      "Register products and their HACCP information.",
+      "製品と製品に対するHACCP情報を登録します。",
+      "Enregistrez les produits et leurs informations HACCP."
+    ],
+    [
+      "Home_CardMonitoring_Desc",
+      "Monitor the processes subject to HACCP and record corrective actions when a deviation is found.",
+      "HACCP対象となっている工程のモニタリングを行います。また、不備があった場合の改善措置を記録します。",
+      "Surveillez les étapes soumises à l'HACCP et consignez les actions correctives en cas d'écart."
+    ],
+    [
+      "Home_Status",
+      "Products: {1} / HACCP rows: {2} / Records: {3}",
+      "製品: {1}件 / HACCP情報: {2}件 / 記録: {3}件",
+      "Produits : {1} / Lignes HACCP : {2} / Enregistrements : {3}"
+    ],
+    [
+      "Button_Go",
+      "Go >",
+      "Go >",
+      "Suite >"
+    ],
+    [
+      "Title_Products",
+      "Products & HACCP registration",
+      "製品・HACCP情報登録",
+      "Produits et informations HACCP"
+    ],
+    [
+      "Title_Monitoring",
+      "Monitoring & corrective actions",
+      "モニタリング・改善措置記録",
+      "Surveillance et actions correctives"
+    ],
+    [
+      "Title_ProductDetail",
+      "Product information",
+      "製品情報",
+      "Fiche produit"
+    ],
+    [
+      "Title_HACCPInfo",
+      "HACCP information",
+      "HACCP情報",
+      "Informations HACCP"
+    ],
+    [
+      "Title_CorrectiveAction",
+      "Corrective action",
+      "改善措置",
+      "Action corrective"
+    ],
+    [
+      "Button_Search",
+      "Search",
+      "検索",
+      "Rechercher"
+    ],
+    [
+      "Button_ShowAll",
+      "Show all",
+      "全表示",
+      "Tout afficher"
+    ],
+    [
+      "Button_New",
+      "New",
+      "新規作成",
+      "Nouveau"
+    ],
+    [
+      "Button_Show",
+      "Show",
+      "表示",
+      "Afficher"
+    ],
+    [
+      "Button_Delete",
+      "Delete",
+      "削除",
+      "Supprimer"
+    ],
+    [
+      "Button_Close",
+      "Close",
+      "閉じる",
+      "Fermer"
+    ],
+    [
+      "Button_Add",
+      "Add",
+      "追加",
+      "Ajouter"
+    ],
+    [
+      "Button_Edit",
+      "Edit",
+      "編集",
+      "Modifier"
+    ],
+    [
+      "Button_Cancel",
+      "Cancel",
+      "キャンセル",
+      "Annuler"
+    ],
+    [
+      "Button_Accept",
+      "OK",
+      "確認",
+      "Valider"
+    ],
+    [
+      "Button_Print",
+      "Print (PDF)",
+      "印刷(PDF)",
+      "Imprimer (PDF)"
+    ],
+    [
+      "Alert_SelectProduct",
+      "Select a product.",
+      "製品を選択してください。",
+      "Sélectionnez un produit."
+    ],
+    [
+      "Alert_SelectHaccp",
+      "Select a HACCP row.",
+      "HACCP情報を選択してください。",
+      "Sélectionnez une ligne HACCP."
+    ],
+    [
+      "Alert_SelectAction",
+      "Select a corrective action.",
+      "改善措置を選択してください。",
+      "Sélectionnez une action corrective."
+    ],
+    [
+      "Alert_SelectRecord",
+      "Select a record.",
+      "記録を選択してください。",
+      "Sélectionnez un enregistrement."
+    ],
+    [
+      "Alert_SelectTarget",
+      "Select a target process.",
+      "対象工程を選択してください。",
+      "Sélectionnez une étape cible."
+    ],
+    [
+      "Alert_ProductHasHaccp",
+      "This product has HACCP rows and cannot be deleted. Delete them first.",
+      "この製品にはHACCP情報が登録されているため削除できません。先にHACCP情報を削除してください。",
+      "Ce produit contient des lignes HACCP et ne peut pas être supprimé. Supprimez-les d'abord."
+    ],
+    [
+      "Confirm_DeleteProduct",
+      "Delete this product?",
+      "この製品を削除しますか？",
+      "Supprimer ce produit ?"
+    ],
+    [
+      "Confirm_DeleteHaccp",
+      "Delete this HACCP row?\rIts corrective actions and records will also be deleted.",
+      "このHACCP情報を削除しますか？\r関連する改善措置と記録も削除されます。",
+      "Supprimer cette ligne HACCP ?\rSes actions correctives et ses enregistrements seront également supprimés."
+    ],
+    [
+      "Confirm_DeleteAction",
+      "Delete this corrective action?",
+      "この改善措置を削除しますか？",
+      "Supprimer cette action corrective ?"
+    ],
+    [
+      "Confirm_DeleteRecord",
+      "Delete this record?",
+      "この記録を削除しますか？",
+      "Supprimer cet enregistrement ?"
+    ],
+    [
+      "Alert_DeleteFailed",
+      "Delete failed: ",
+      "削除に失敗しました: ",
+      "Échec de la suppression : "
+    ],
+    [
+      "Alert_SaveFailed",
+      "Save failed: ",
+      "保存に失敗しました: ",
+      "Échec de l'enregistrement : "
+    ],
+    [
+      "Alert_NoRecords",
+      "There are no records to print.",
+      "印刷する記録がありません。",
+      "Aucun enregistrement à imprimer."
+    ],
+    [
+      "Alert_AddHaccpNewProduct",
+      "HACCP rows cannot be added to a new product. Save the product with “OK” first.",
+      "新しい製品にはHACCP情報を追加できません。まず「確認」で製品を保存してください。",
+      "Impossible d'ajouter des lignes HACCP à un nouveau produit. Enregistrez d'abord le produit (Valider)."
+    ],
+    [
+      "Alert_AddActionNewHaccp",
+      "Corrective actions cannot be added to a new HACCP row. Save it with “OK” first.",
+      "新しいHACCP情報には改善措置を追加できません。まず「確認」で保存してください。",
+      "Impossible d'ajouter des actions correctives à une nouvelle ligne HACCP. Enregistrez-la d'abord (Valider)."
+    ],
+    [
+      "Alert_SeedFailed",
+      "Failed to save sample data: ",
+      "サンプルデータの保存に失敗しました: ",
+      "Échec de l'enregistrement des données d'exemple : "
+    ],
+    [
+      "Print_Title",
+      "Corrective action records",
+      "改善措置記録",
+      "Enregistrements des actions correctives"
+    ]
+  ],
+  "fields": [
+    [
+      "Field_ProductNo",
+      "Product No.",
+      "製品番号",
+      "N° de produit"
+    ],
+    [
+      "Field_ProductName",
+      "Product name",
+      "製品名",
+      "Nom du produit"
+    ],
+    [
+      "Field_Process",
+      "Process",
+      "工程",
+      "Étape"
+    ],
+    [
+      "Field_Hazard",
+      "Hazard",
+      "危害要因",
+      "Danger"
+    ],
+    [
+      "Field_Occurrence",
+      "Occurrence factor",
+      "発生要因",
+      "Cause d'apparition"
+    ],
+    [
+      "Field_ControlMeasure",
+      "Control measure",
+      "管理手段",
+      "Moyen de maîtrise"
+    ],
+    [
+      "Field_Criteria",
+      "Control criteria",
+      "管理基準",
+      "Critère de maîtrise"
+    ],
+    [
+      "Field_MonitoringMethod",
+      "Monitoring method",
+      "モニタリング方法",
+      "Méthode de surveillance"
+    ],
+    [
+      "Field_Monitor",
+      "Monitor",
+      "モニタリング者",
+      "Responsable de la surveillance"
+    ],
+    [
+      "Field_NonconformityCause",
+      "Cause of nonconformity",
+      "不適合の原因",
+      "Cause de non-conformité"
+    ],
+    [
+      "Field_ActionName",
+      "Corrective action",
+      "改善措置",
+      "Action corrective"
+    ],
+    [
+      "Field_ActionContent",
+      "Action taken",
+      "措置内容",
+      "Mesures prises"
+    ],
+    [
+      "Field_Owner",
+      "Owner",
+      "担当者",
+      "Intervenant"
+    ],
+    [
+      "Field_Manager",
+      "Manager",
+      "責任者",
+      "Responsable"
+    ],
+    [
+      "Field_Date",
+      "Date",
+      "日付",
+      "Date"
+    ],
+    [
+      "Field_Result",
+      "Result",
+      "結果",
+      "Résultat"
+    ],
+    [
+      "Field_Deviation",
+      "Deviation",
+      "逸脱内容",
+      "Écart constaté"
+    ],
+    [
+      "Field_ActionOwner",
+      "Action owner",
+      "措置担当者",
+      "Intervenant de l'action"
+    ],
+    [
+      "Field_Evaluation",
+      "Action evaluation",
+      "措置評価",
+      "Évaluation de l'action"
+    ],
+    [
+      "Field_ManagerName",
+      "Manager name",
+      "責任者名",
+      "Nom du responsable"
+    ],
+    [
+      "Field_HaccpCount",
+      "HACCP items",
+      "HACCP項目",
+      "Éléments HACCP"
+    ],
+    [
+      "Section_HaccpInfo",
+      "HACCP information",
+      "HACCP情報",
+      "Informations HACCP"
+    ],
+    [
+      "Section_Actions",
+      "Corrective actions",
+      "改善措置",
+      "Actions correctives"
+    ],
+    [
+      "Section_Target",
+      "Target processes",
+      "対象工程",
+      "Étapes ciblées"
+    ],
+    [
+      "Search_Products",
+      "Product name or number",
+      "製品名または製品番号",
+      "Nom ou numéro de produit"
+    ],
+    [
+      "Search_Records",
+      "Result, deviation or action",
+      "結果・逸脱内容・措置内容",
+      "Résultat, écart ou mesure"
+    ]
+  ]
+}

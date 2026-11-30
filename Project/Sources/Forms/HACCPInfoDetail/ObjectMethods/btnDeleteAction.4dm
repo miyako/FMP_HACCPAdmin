@@ -3,19 +3,18 @@ If (FORM Event.code=On Clicked)
 	var $status : Object
 
 	If (Form.currentAction=Null)
-		ALERT("改善措置を選択してください。")
+		ALERT(Localized string("Alert_SelectAction"))
 		return
 	End if
 
-	If (Not(CONFIRM("この改善措置を削除しますか？"; "削除する")))
-		return
-	End if
-
-	$status:=Form.currentAction.drop()
-	If ($status.success)
-		Form.currentAction:=Null
-		Form.entity.correctiveActions.refresh()
-	Else
-		ALERT("削除に失敗しました: "+$status.errors[0].message)
+	CONFIRM(Localized string("Confirm_DeleteAction"); Localized string("Button_Delete"))
+	If (OK=1)
+		$status:=Form.currentAction.drop()
+		If ($status.success)
+			Form.currentAction:=Null
+			Form.entity.correctiveActions.refresh()
+		Else
+			ALERT(Localized string("Alert_DeleteFailed")+$status.errors[0].message)
+		End if
 	End if
 End if

@@ -113,7 +113,9 @@ Ported from the Claris FileMaker sample "HACCP管理" (hdi2/0144). Mapping decis
 | 改善措置記録 | `MonitoringRecords` | 結果（モニタリング結果）is free text: measurement values plus a pass/fail judgement |
 | 年/月/日 + 午前/午後 timestamps | `Date` fields | time of day dropped |
 
-* Table/field identifiers are English for ORDA/LSP reliability; UI text and data are Japanese literals (no XLIFF) -- this demo targets a Japanese audience.
+* Table/field identifiers are English for ORDA/LSP reliability.
+* The UI is localised with XLIFF in three languages -- English, Japanese and French (`Resources/{en,ja,fr}.lproj/`). English is the XLIFF source language; Japanese is the original sample's language and the runtime fallback. `onStartup` follows the OS language (`Get database localization(User system localization)` → `SET DATABASE LOCALIZATION`), falling back to Japanese. All user-visible strings live in `tools/localisation/strings.json`, which generates the paired XLIFF files; form JSON uses `:xliff:` references and methods use `Localized string`. Sample **data** stays Japanese under every UI language.
+* The layouts follow the original FileMaker sample's screenshots in spirit: a title band on each window, search controls on the title row of the list windows, and a Home hub with two cards (heading, description and a "Go >" button each).
 * The original FileMaker layouts and sample data were extracted from the `.fmp12` file with [fmptools](https://github.com/evanmiller/fmptools) (`fmp2json`), which dumps every table's columns and records as JSON; the seeded data in `GenerateSampleData` mirrors it. FileMaker itself is not installed on the porting machine.
 * The original records carry full timestamps (年/月/日 + 午前/午後); the port stores dates only (`createdAt`/`updatedAt`/`recordDate`).
 
@@ -132,3 +134,8 @@ Ported from the Claris FileMaker sample "HACCP管理" (hdi2/0144). Mapping decis
 ![HACCP info detail with corrective actions](docs/images/haccpinfo-data.png)
 ![Monitoring list](docs/images/monitoringlist.png)
 ![Monitoring detail](docs/images/monitoringdetail-data.png)
+
+The UI also runs in English and French (chosen from the OS language at startup):
+
+![Product list (English)](docs/images/productlist-en.png)
+![Home (French)](docs/images/home-fr.png)

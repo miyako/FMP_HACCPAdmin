@@ -1,4 +1,4 @@
 // Home form method
 If (FORM Event.code=On Load)
-	Form.statusText:="製品: "+String(ds.Products.all().length)+"件 / HACCP情報: "+String(ds.HACCPInfos.all().length)+"件 / 記録: "+String(ds.MonitoringRecords.all().length)+"件"
+	Form.statusText:=Replace string(Replace string(Replace string(Localized string("Home_Status"); "{1}"; String(ds.Products.all().length)); "{2}"; String(ds.HACCPInfos.all().length)); "{3}"; String(ds.MonitoringRecords.all().length))
 End if

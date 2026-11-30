@@ -7,7 +7,7 @@ var $window : Integer
 var $status : Object
 
 If (Form.currentHaccp=Null)
-	ALERT("HACCP情報を選択してください。")
+	ALERT(Localized string("Alert_SelectHaccp"))
 	return
 End if
 
@@ -22,6 +22,6 @@ If ($form.accepted)
 	StampAudit($form.entity; False)
 	$status:=$form.entity.save()
 	If (Not($status.success))
-		ALERT("保存に失敗しました: "+$status.errors[0].message)
+		ALERT(Localized string("Alert_SaveFailed")+$status.errors[0].message)
 	End if
 End if

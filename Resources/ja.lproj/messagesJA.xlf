@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file datatype="plaintext" original="messages" source-language="en" target-language="ja">
+		<body>
+			<trans-unit id="App_Title" resname="App_Title">
+				<source>HACCP管理</source>
+				<target>HACCP管理</target>
+			</trans-unit>
+			<trans-unit id="Home_Login" resname="Home_Login">
+				<source>Login: admin</source>
+				<target>ログイン: admin</target>
+			</trans-unit>
+			<trans-unit id="Home_CardProducts_Desc" resname="Home_CardProducts_Desc">
+				<source>Register products and their HACCP information.</source>
+				<target>製品と製品に対するHACCP情報を登録します。</target>
+			</trans-unit>
+			<trans-unit id="Home_CardMonitoring_Desc" resname="Home_CardMonitoring_Desc">
+				<source>Monitor the processes subject to HACCP and record corrective actions when a deviation is found.</source>
+				<target>HACCP対象となっている工程のモニタリングを行います。また、不備があった場合の改善措置を記録します。</target>
+			</trans-unit>
+			<trans-unit id="Home_Status" resname="Home_Status">
+				<source>Products: {1} / HACCP rows: {2} / Records: {3}</source>
+				<target>製品: {1}件 / HACCP情報: {2}件 / 記録: {3}件</target>
+			</trans-unit>
+			<trans-unit id="Button_Go" resname="Button_Go">
+				<source>Go &gt;</source>
+				<target>Go &gt;</target>
+			</trans-unit>
+			<trans-unit id="Title_Products" resname="Title_Products">
+				<source>Products &amp; HACCP registration</source>
+				<target>製品・HACCP情報登録</target>
+			</trans-unit>
+			<trans-unit id="Title_Monitoring" resname="Title_Monitoring">
+				<source>Monitoring &amp; corrective actions</source>
+				<target>モニタリング・改善措置記録</target>
+			</trans-unit>
+			<trans-unit id="Title_ProductDetail" resname="Title_ProductDetail">
+				<source>Product information</source>
+				<target>製品情報</target>
+			</trans-unit>
+			<trans-unit id="Title_HACCPInfo" resname="Title_HACCPInfo">
+				<source>HACCP information</source>
+				<target>HACCP情報</target>
+			</trans-unit>
+			<trans-unit id="Title_CorrectiveAction" resname="Title_CorrectiveAction">
+				<source>Corrective action</source>
+				<target>改善措置</target>
+			</trans-unit>
+			<trans-unit id="Button_Search" resname="Button_Search">
+				<source>Search</source>
+				<target>検索</target>
+			</trans-unit>
+			<trans-unit id="Button_ShowAll" resname="Button_ShowAll">
+				<source>Show all</source>
+				<target>全表示</target>
+			</trans-unit>
+			<trans-unit id="Button_New" resname="Button_New">
+				<source>New</source>
+				<target>新規作成</target>
+			</trans-unit>
+			<trans-unit id="Button_Show" resname="Button_Show">
+				<source>Show</source>
+				<target>表示</target>
+			</trans-unit>
+			<trans-unit id="Button_Delete" resname="Button_Delete">
+				<source>Delete</source>
+				<target>削除</target>
+			</trans-unit>
+			<trans-unit id="Button_Close" resname="Button_Close">
+				<source>Close</source>
+				<target>閉じる</target>
+			</trans-unit>
+			<trans-unit id="Button_Add" resname="Button_Add">
+				<source>Add</source>
+				<target>追加</target>
+			</trans-unit>
+			<trans-unit id="Button_Edit" resname="Button_Edit">
+				<source>Edit</source>
+				<target>編集</target>
+			</trans-unit>
+			<trans-unit id="Button_Cancel" resname="Button_Cancel">
+				<source>Cancel</source>
+				<target>キャンセル</target>
+			</trans-unit>
+			<trans-unit id="Button_Accept" resname="Button_Accept">
+				<source>OK</source>
+				<target>確認</target>
+			</trans-unit>
+			<trans-unit id="Button_Print" resname="Button_Print">
+				<source>Print (PDF)</source>
+				<target>印刷(PDF)</target>
+			</trans-unit>
+			<trans-unit id="Alert_SelectProduct" resname="Alert_SelectProduct">
+				<source>Select a product.</source>
+				<target>製品を選択してください。</target>
+			</trans-unit>
+			<trans-unit id="Alert_SelectHaccp" resname="Alert_SelectHaccp">
+				<source>Select a HACCP row.</source>
+				<target>HACCP情報を選択してください。</target>
+			</trans-unit>
+			<trans-unit id="Alert_SelectAction" resname="Alert_SelectAction">
+				<source>Select a corrective action.</source>
+				<target>改善措置を選択してください。</target>
+			</trans-unit>
+			<trans-unit id="Alert_SelectRecord" resname="Alert_SelectRecord">
+				<source>Select a record.</source>
+				<target>記録を選択してください。</target>
+			</trans-unit>
+			<trans-unit id="Alert_SelectTarget" resname="Alert_SelectTarget">
+				<source>Select a target process.</source>
+				<target>対象工程を選択してください。</target>
+			</trans-unit>
+			<trans-unit id="Alert_ProductHasHaccp" resname="Alert_ProductHasHaccp">
+				<source>This product has HACCP rows and cannot be deleted. Delete them first.</source>
+				<target>この製品にはHACCP情報が登録されているため削除できません。先にHACCP情報を削除してください。</target>
+			</trans-unit>
+			<trans-unit id="Confirm_DeleteProduct" resname="Confirm_DeleteProduct">
+				<source>Delete this product?</source>
+				<target>この製品を削除しますか？</target>
+			</trans-unit>
+			<trans-unit id="Confirm_DeleteHaccp" resname="Confirm_DeleteHaccp">
+				<source>Delete this HACCP row?&#13;Its corrective actions and records will also be deleted.</source>
+				<target>このHACCP情報を削除しますか？&#13;関連する改善措置と記録も削除されます。</target>
+			</trans-unit>
+			<trans-unit id="Confirm_DeleteAction" resname="Confirm_DeleteAction">
+				<source>Delete this corrective action?</source>
+				<target>この改善措置を削除しますか？</target>
+			</trans-unit>
+			<trans-unit id="Confirm_DeleteRecord" resname="Confirm_DeleteRecord">
+				<source>Delete this record?</source>
+				<target>この記録を削除しますか？</target>
+			</trans-unit>
+			<trans-unit id="Alert_DeleteFailed" resname="Alert_DeleteFailed">
+				<source>Delete failed: </source>
+				<target>削除に失敗しました: </target>
+			</trans-unit>
+			<trans-unit id="Alert_SaveFailed" resname="Alert_SaveFailed">
+				<source>Save failed: </source>
+				<target>保存に失敗しました: </target>
+			</trans-unit>
+			<trans-unit id="Alert_NoRecords" resname="Alert_NoRecords">
+				<source>There are no records to print.</source>
+				<target>印刷する記録がありません。</target>
+			</trans-unit>
+			<trans-unit id="Alert_AddHaccpNewProduct" resname="Alert_AddHaccpNewProduct">
+				<source>HACCP rows cannot be added to a new product. Save the product with “OK” first.</source>
+				<target>新しい製品にはHACCP情報を追加できません。まず「確認」で製品を保存してください。</target>
+			</trans-unit>
+			<trans-unit id="Alert_AddActionNewHaccp" resname="Alert_AddActionNewHaccp">
+				<source>Corrective actions cannot be added to a new HACCP row. Save it with “OK” first.</source>
+				<target>新しいHACCP情報には改善措置を追加できません。まず「確認」で保存してください。</target>
+			</trans-unit>
+			<trans-unit id="Alert_SeedFailed" resname="Alert_SeedFailed">
+				<source>Failed to save sample data: </source>
+				<target>サンプルデータの保存に失敗しました: </target>
+			</trans-unit>
+			<trans-unit id="Print_Title" resname="Print_Title">
+				<source>Corrective action records</source>
+				<target>改善措置記録</target>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

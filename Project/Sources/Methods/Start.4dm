@@ -14,7 +14,7 @@ If (Count parameters=0)
 End if
 
 // worker 1 from here on: already open? bring it to the front instead of opening a duplicate
-$title:="HACCP管理"
+$title:=Localized string("App_Title")
 
 // first launch: seed the demo data (returns early when data already exists)
 GenerateSampleData

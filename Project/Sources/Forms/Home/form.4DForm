@@ -1,101 +1,260 @@
 {
-	"$4d": {
-		"version": "1",
-		"kind": "form"
-	},
-	"windowSizingX": "fixed",
-	"windowSizingY": "fixed",
-	"windowMinWidth": 480,
-	"windowMinHeight": 320,
-	"windowMaxWidth": 480,
-	"windowMaxHeight": 320,
-	"rightMargin": 0,
-	"bottomMargin": 0,
-	"events": [
-		"onLoad"
-	],
-	"windowTitle": "HACCP管理",
-	"method": "method.4dm",
-	"destination": "detailScreen",
-	"pages": [
-		{
-			"objects": {}
-		},
-		{
-			"objects": {
-				"titleText": {
-					"type": "text",
-					"class": "title",
-					"top": 24,
-					"left": 20,
-					"width": 440,
-					"height": 40,
-					"text": "HACCP管理"
-				},
-				"subtitleText": {
-					"type": "text",
-					"top": 68,
-					"left": 20,
-					"width": 440,
-					"height": 20,
-					"fontSize": 12,
-					"horizontalAlignment": "center",
-					"stroke": "#666666",
-					"text": "FileMaker サンプル「HACCP管理」の 4D 移植版"
-				},
-				"userText": {
-					"type": "text",
-					"top": 96,
-					"left": 20,
-					"width": 440,
-					"height": 20,
-					"fontSize": 13,
-					"horizontalAlignment": "center",
-					"text": "ログイン: admin"
-				},
-				"btnProducts": {
-					"type": "button",
-					"class": "primary",
-					"style": "flat",
-					"top": 140,
-					"left": 80,
-					"width": 320,
-					"height": 48,
-					"text": "製品・HACCP情報登録",
-					"method": "ObjectMethods/btnProducts.4dm",
-					"events": [
-						"onClick"
-					]
-				},
-				"btnMonitoring": {
-					"type": "button",
-					"class": "primary",
-					"style": "flat",
-					"top": 200,
-					"left": 80,
-					"width": 320,
-					"height": 48,
-					"text": "モニタリング・改善措置記録",
-					"method": "ObjectMethods/btnMonitoring.4dm",
-					"events": [
-						"onClick"
-					]
-				},
-				"statusText": {
-					"type": "input",
-					"class": "status",
-					"dataSource": "Form.statusText",
-					"top": 272,
-					"left": 20,
-					"width": 440,
-					"height": 24,
-					"dataSourceTypeHint": "text",
-					"enterable": false,
-					"borderStyle": "none",
-					"hideFocusRing": true,
-					"horizontalAlignment": "left"
-				}
-			}
-		}
-	]
+  "$4d": {
+    "version": "1",
+    "kind": "form"
+  },
+  "windowSizingX": "fixed",
+  "windowSizingY": "fixed",
+  "windowMinWidth": 480,
+  "windowMinHeight": 360,
+  "windowMaxWidth": 480,
+  "windowMaxHeight": 360,
+  "rightMargin": 0,
+  "bottomMargin": 0,
+  "events": [
+    "onLoad"
+  ],
+  "windowTitle": ":xliff:App_Title",
+  "method": "method.4dm",
+  "destination": "detailScreen",
+  "pages": [
+    {
+      "objects": {
+        "titleText": {
+          "type": "text",
+          "class": "title",
+          "top": 20,
+          "left": 20,
+          "width": 440,
+          "height": 40,
+          "text": ":xliff:App_Title"
+        },
+        "userText": {
+          "type": "text",
+          "top": 64,
+          "left": 20,
+          "width": 440,
+          "height": 18,
+          "fontSize": 12,
+          "stroke": "#666666",
+          "text": ":xliff:Home_Login"
+        },
+        "card1Title": {
+          "type": "text",
+          "class": "cardTitle",
+          "top": 100,
+          "left": 40,
+          "width": 300,
+          "height": 22,
+          "text": ":xliff:Title_Products"
+        },
+        "card1Desc": {
+          "type": "text",
+          "class": "cardDesc",
+          "top": 126,
+          "left": 40,
+          "width": 300,
+          "height": 56,
+          "text": ":xliff:Home_CardProducts_Desc"
+        },
+        "btnGo1": {
+          "type": "button",
+          "class": "primary",
+          "style": "flat",
+          "top": 134,
+          "left": 360,
+          "width": 90,
+          "height": 32,
+          "text": ":xliff:Button_Go",
+          "method": "ObjectMethods/btnProducts.4dm",
+          "events": [
+            "onClick"
+          ]
+        },
+        "rule1": {
+          "type": "line",
+          "top": 196,
+          "left": 40,
+          "width": 410,
+          "height": 1,
+          "stroke": "#d9d9d9",
+          "lineCap": "square"
+        },
+        "card2Title": {
+          "type": "text",
+          "class": "cardTitle",
+          "top": 212,
+          "left": 40,
+          "width": 300,
+          "height": 22,
+          "text": ":xliff:Title_Monitoring"
+        },
+        "card2Desc": {
+          "type": "text",
+          "class": "cardDesc",
+          "top": 238,
+          "left": 40,
+          "width": 300,
+          "height": 72,
+          "text": ":xliff:Home_CardMonitoring_Desc"
+        },
+        "btnGo2": {
+          "type": "button",
+          "class": "primary",
+          "style": "flat",
+          "top": 262,
+          "left": 360,
+          "width": 90,
+          "height": 32,
+          "text": ":xliff:Button_Go",
+          "method": "ObjectMethods/btnMonitoring.4dm",
+          "events": [
+            "onClick"
+          ]
+        },
+        "btnClose": {
+          "type": "button",
+          "top": 314,
+          "left": 20,
+          "width": 100,
+          "height": 28,
+          "text": ":xliff:Button_Close",
+          "method": "ObjectMethods/btnClose.4dm",
+          "events": [
+            "onClick"
+          ]
+        },
+        "statusText": {
+          "type": "input",
+          "class": "status",
+          "top": 318,
+          "left": 130,
+          "width": 330,
+          "height": 20,
+          "dataSource": "Form.statusText",
+          "enterable": false,
+          "focusable": false
+        }
+      }
+    },
+    {
+      "objects": {
+        "titleText": {
+          "type": "text",
+          "class": "title",
+          "top": 20,
+          "left": 20,
+          "width": 440,
+          "height": 40,
+          "text": ":xliff:App_Title"
+        },
+        "userText": {
+          "type": "text",
+          "top": 64,
+          "left": 20,
+          "width": 440,
+          "height": 18,
+          "fontSize": 12,
+          "stroke": "#666666",
+          "text": ":xliff:Home_Login"
+        },
+        "card1Title": {
+          "type": "text",
+          "class": "cardTitle",
+          "top": 100,
+          "left": 40,
+          "width": 300,
+          "height": 22,
+          "text": ":xliff:Title_Products"
+        },
+        "card1Desc": {
+          "type": "text",
+          "class": "cardDesc",
+          "top": 126,
+          "left": 40,
+          "width": 300,
+          "height": 56,
+          "text": ":xliff:Home_CardProducts_Desc"
+        },
+        "btnGo1": {
+          "type": "button",
+          "class": "primary",
+          "style": "flat",
+          "top": 134,
+          "left": 360,
+          "width": 90,
+          "height": 32,
+          "text": ":xliff:Button_Go",
+          "method": "ObjectMethods/btnProducts.4dm",
+          "events": [
+            "onClick"
+          ]
+        },
+        "rule1": {
+          "type": "line",
+          "top": 196,
+          "left": 40,
+          "width": 410,
+          "height": 1,
+          "stroke": "#d9d9d9",
+          "lineCap": "square"
+        },
+        "card2Title": {
+          "type": "text",
+          "class": "cardTitle",
+          "top": 212,
+          "left": 40,
+          "width": 300,
+          "height": 22,
+          "text": ":xliff:Title_Monitoring"
+        },
+        "card2Desc": {
+          "type": "text",
+          "class": "cardDesc",
+          "top": 238,
+          "left": 40,
+          "width": 300,
+          "height": 72,
+          "text": ":xliff:Home_CardMonitoring_Desc"
+        },
+        "btnGo2": {
+          "type": "button",
+          "class": "primary",
+          "style": "flat",
+          "top": 262,
+          "left": 360,
+          "width": 90,
+          "height": 32,
+          "text": ":xliff:Button_Go",
+          "method": "ObjectMethods/btnMonitoring.4dm",
+          "events": [
+            "onClick"
+          ]
+        },
+        "btnClose": {
+          "type": "button",
+          "top": 314,
+          "left": 20,
+          "width": 100,
+          "height": 28,
+          "text": ":xliff:Button_Close",
+          "method": "ObjectMethods/btnClose.4dm",
+          "events": [
+            "onClick"
+          ]
+        },
+        "statusText": {
+          "type": "input",
+          "class": "status",
+          "top": 318,
+          "left": 130,
+          "width": 330,
+          "height": 20,
+          "dataSource": "Form.statusText",
+          "enterable": false,
+          "focusable": false
+        }
+      }
+    }
+  ]
 }

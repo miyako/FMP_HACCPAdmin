@@ -17,7 +17,7 @@ If (FORM Event.code=On Clicked)
 		If ($status.success)
 			LoadProducts(Form.searchText)
 		Else
-			ALERT("保存に失敗しました: "+$status.errors[0].message)
+			ALERT(Localized string("Alert_SaveFailed")+$status.errors[0].message)
 		End if
 	End if
 End if

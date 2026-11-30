@@ -11,6 +11,7 @@
 
 var $products : Collection
 var $productIds : Collection
+var $p : Object
 var $haccp : cs.HACCPInfosEntity
 var $haccpIds : Collection
 var $status : Object
@@ -38,7 +39,7 @@ For each ($p; $products)
 	$product.updatedBy:="admin"
 	$status:=$product.save()
 	If (Not($status.success))
-		ALERT("サンプルデータの保存に失敗しました: "+$status.errors[0].message)
+		ALERT(Localized string("Alert_SeedFailed")+$status.errors[0].message)
 		return
 	End if
 	$productIds.push($product)

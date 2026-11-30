@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file datatype="plaintext" original="fields" source-language="en" target-language="en">
+		<body>
+			<trans-unit id="Field_ProductNo" resname="Field_ProductNo">
+				<source>Product No.</source>
+				<target>Product No.</target>
+			</trans-unit>
+			<trans-unit id="Field_ProductName" resname="Field_ProductName">
+				<source>Product name</source>
+				<target>Product name</target>
+			</trans-unit>
+			<trans-unit id="Field_Process" resname="Field_Process">
+				<source>Process</source>
+				<target>Process</target>
+			</trans-unit>
+			<trans-unit id="Field_Hazard" resname="Field_Hazard">
+				<source>Hazard</source>
+				<target>Hazard</target>
+			</trans-unit>
+			<trans-unit id="Field_Occurrence" resname="Field_Occurrence">
+				<source>Occurrence factor</source>
+				<target>Occurrence factor</target>
+			</trans-unit>
+			<trans-unit id="Field_ControlMeasure" resname="Field_ControlMeasure">
+				<source>Control measure</source>
+				<target>Control measure</target>
+			</trans-unit>
+			<trans-unit id="Field_Criteria" resname="Field_Criteria">
+				<source>Control criteria</source>
+				<target>Control criteria</target>
+			</trans-unit>
+			<trans-unit id="Field_MonitoringMethod" resname="Field_MonitoringMethod">
+				<source>Monitoring method</source>
+				<target>Monitoring method</target>
+			</trans-unit>
+			<trans-unit id="Field_Monitor" resname="Field_Monitor">
+				<source>Monitor</source>
+				<target>Monitor</target>
+			</trans-unit>
+			<trans-unit id="Field_NonconformityCause" resname="Field_NonconformityCause">
+				<source>Cause of nonconformity</source>
+				<target>Cause of nonconformity</target>
+			</trans-unit>
+			<trans-unit id="Field_ActionName" resname="Field_ActionName">
+				<source>Corrective action</source>
+				<target>Corrective action</target>
+			</trans-unit>
+			<trans-unit id="Field_ActionContent" resname="Field_ActionContent">
+				<source>Action taken</source>
+				<target>Action taken</target>
+			</trans-unit>
+			<trans-unit id="Field_Owner" resname="Field_Owner">
+				<source>Owner</source>
+				<target>Owner</target>
+			</trans-unit>
+			<trans-unit id="Field_Manager" resname="Field_Manager">
+				<source>Manager</source>
+				<target>Manager</target>
+			</trans-unit>
+			<trans-unit id="Field_Date" resname="Field_Date">
+				<source>Date</source>
+				<target>Date</target>
+			</trans-unit>
+			<trans-unit id="Field_Result" resname="Field_Result">
+				<source>Result</source>
+				<target>Result</target>
+			</trans-unit>
+			<trans-unit id="Field_Deviation" resname="Field_Deviation">
+				<source>Deviation</source>
+				<target>Deviation</target>
+			</trans-unit>
+			<trans-unit id="Field_ActionOwner" resname="Field_ActionOwner">
+				<source>Action owner</source>
+				<target>Action owner</target>
+			</trans-unit>
+			<trans-unit id="Field_Evaluation" resname="Field_Evaluation">
+				<source>Action evaluation</source>
+				<target>Action evaluation</target>
+			</trans-unit>
+			<trans-unit id="Field_ManagerName" resname="Field_ManagerName">
+				<source>Manager name</source>
+				<target>Manager name</target>
+			</trans-unit>
+			<trans-unit id="Field_HaccpCount" resname="Field_HaccpCount">
+				<source>HACCP items</source>
+				<target>HACCP items</target>
+			</trans-unit>
+			<trans-unit id="Section_HaccpInfo" resname="Section_HaccpInfo">
+				<source>HACCP information</source>
+				<target>HACCP information</target>
+			</trans-unit>
+			<trans-unit id="Section_Actions" resname="Section_Actions">
+				<source>Corrective actions</source>
+				<target>Corrective actions</target>
+			</trans-unit>
+			<trans-unit id="Section_Target" resname="Section_Target">
+				<source>Target processes</source>
+				<target>Target processes</target>
+			</trans-unit>
+			<trans-unit id="Search_Products" resname="Search_Products">
+				<source>Product name or number</source>
+				<target>Product name or number</target>
+			</trans-unit>
+			<trans-unit id="Search_Records" resname="Search_Records">
+				<source>Result, deviation or action</source>
+				<target>Result, deviation or action</target>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

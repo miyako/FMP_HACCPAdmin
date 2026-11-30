@@ -20,5 +20,5 @@ $out.updatedAt:=$stamp
 $out.updatedBy:="admin"
 $status:=$out.save()
 If (Not($status.success))
-	ALERT("サンプルデータの保存に失敗しました: "+$status.errors[0].message)
+	ALERT(Localized string("Alert_SeedFailed")+$status.errors[0].message)
 End if

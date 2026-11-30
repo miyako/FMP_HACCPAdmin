@@ -14,7 +14,7 @@ If (FORM Event.code=On Clicked)
 
 	If ($form.accepted)
 		If ($form.currentHaccp=Null)
-			ALERT("対象工程を選択してください。")
+			ALERT(Localized string("Alert_SelectTarget"))
 			return
 		End if
 		$form.entity.haccpInfo:=$form.currentHaccp
@@ -23,7 +23,7 @@ If (FORM Event.code=On Clicked)
 		If ($status.success)
 			LoadMonitoring(Form.searchText)
 		Else
-			ALERT("保存に失敗しました: "+$status.errors[0].message)
+			ALERT(Localized string("Alert_SaveFailed")+$status.errors[0].message)
 		End if
 	End if
 End if

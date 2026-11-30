@@ -7,7 +7,7 @@ var $window : Integer
 var $status : Object
 
 If (Form.currentAction=Null)
-	ALERT("改善措置を選択してください。")
+	ALERT(Localized string("Alert_SelectAction"))
 	return
 End if
 
@@ -22,6 +22,6 @@ If ($form.accepted)
 	StampAudit($form.entity; False)
 	$status:=$form.entity.save()
 	If (Not($status.success))
-		ALERT("保存に失敗しました: "+$status.errors[0].message)
+		ALERT(Localized string("Alert_SaveFailed")+$status.errors[0].message)
 	End if
 End if

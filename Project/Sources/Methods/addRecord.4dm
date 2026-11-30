@@ -20,5 +20,5 @@ $record.updatedAt:=!2025-03-11!
 $record.updatedBy:="admin"
 $status:=$record.save()
 If (Not($status.success))
-	ALERT("サンプルデータの保存に失敗しました: "+$status.errors[0].message)
+	ALERT(Localized string("Alert_SeedFailed")+$status.errors[0].message)
 End if

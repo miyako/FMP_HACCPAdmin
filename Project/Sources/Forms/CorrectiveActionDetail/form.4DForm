@@ -1,119 +1,132 @@
 {
-	"$4d": {
-		"version": "1",
-		"kind": "form"
-	},
-	"windowSizingX": "fixed",
-	"windowSizingY": "fixed",
-	"windowMinWidth": 480,
-	"windowMinHeight": 300,
-	"windowMaxWidth": 480,
-	"windowMaxHeight": 300,
-	"rightMargin": 0,
-	"bottomMargin": 0,
-	"events": ["onLoad"],
-	"windowTitle": "改善措置",
-	"method": "method.4dm",
-	"destination": "detailScreen",
-	"pages": [
-		{ "objects": {} },
-		{
-			"objects": {
-				"lblActionName": {
-					"type": "text",
-					"top": 22,
-					"left": 20,
-					"width": 90,
-					"height": 20,
-					"verticalAlign": "middle",
-					"text": "改善措置:"
-				},
-				"inpActionName": {
-					"type": "input",
-					"dataSource": "Form.entity.actionName",
-					"dataSourceTypeHint": "text",
-					"top": 20,
-					"left": 120,
-					"width": 340,
-					"height": 24
-				},
-				"lblActionContent": {
-					"type": "text",
-					"top": 56,
-					"left": 20,
-					"width": 90,
-					"height": 20,
-					"verticalAlign": "top",
-					"text": "措置内容:"
-				},
-				"inpActionContent": {
-					"type": "input",
-					"dataSource": "Form.entity.actionContent",
-					"dataSourceTypeHint": "text",
-					"top": 54,
-					"left": 120,
-					"width": 340,
-					"height": 72,
-					"multiline": "automatic",
-					"wordwrap": "normal"
-				},
-				"lblOwner": {
-					"type": "text",
-					"top": 140,
-					"left": 20,
-					"width": 90,
-					"height": 20,
-					"verticalAlign": "middle",
-					"text": "担当者:"
-				},
-				"inpOwner": {
-					"type": "input",
-					"dataSource": "Form.entity.owner",
-					"dataSourceTypeHint": "text",
-					"top": 138,
-					"left": 120,
-					"width": 160,
-					"height": 24
-				},
-				"lblManager": {
-					"type": "text",
-					"top": 140,
-					"left": 300,
-					"width": 60,
-					"height": 20,
-					"verticalAlign": "middle",
-					"text": "責任者:"
-				},
-				"inpManager": {
-					"type": "input",
-					"dataSource": "Form.entity.manager",
-					"dataSourceTypeHint": "text",
-					"top": 138,
-					"left": 370,
-					"width": 90,
-					"height": 24
-				},
-				"btnCancel": {
-					"type": "button",
-					"top": 244,
-					"left": 240,
-					"width": 110,
-					"height": 28,
-					"text": "キャンセル",
-					"action": "cancel"
-				},
-				"btnAccept": {
-					"type": "button",
-					"top": 244,
-					"left": 350,
-					"width": 110,
-					"height": 28,
-					"text": "確認",
-					"style": "regular",
-					"defaultButton": true,
-					"action": "accept"
-				}
-			}
-		}
-	]
+  "$4d": {
+    "version": "1",
+    "kind": "form"
+  },
+  "windowSizingX": "fixed",
+  "windowSizingY": "fixed",
+  "windowMinWidth": 480,
+  "windowMinHeight": 332,
+  "windowMaxWidth": 480,
+  "windowMaxHeight": 332,
+  "rightMargin": 0,
+  "bottomMargin": 0,
+  "events": [
+    "onLoad"
+  ],
+  "windowTitle": ":xliff:Title_CorrectiveAction",
+  "method": "method.4dm",
+  "destination": "detailScreen",
+  "pages": [
+    {
+      "objects": {}
+    },
+    {
+      "objects": {
+        "lblActionName": {
+          "type": "text",
+          "top": 54,
+          "left": 20,
+          "width": 90,
+          "height": 20,
+          "verticalAlign": "middle",
+          "text": ":xliff:Field_ActionName"
+        },
+        "inpActionName": {
+          "type": "input",
+          "dataSource": "Form.entity.actionName",
+          "dataSourceTypeHint": "text",
+          "top": 52,
+          "left": 120,
+          "width": 340,
+          "height": 24
+        },
+        "lblActionContent": {
+          "type": "text",
+          "top": 88,
+          "left": 20,
+          "width": 90,
+          "height": 20,
+          "verticalAlign": "top",
+          "text": ":xliff:Field_ActionContent"
+        },
+        "inpActionContent": {
+          "type": "input",
+          "dataSource": "Form.entity.actionContent",
+          "dataSourceTypeHint": "text",
+          "top": 86,
+          "left": 120,
+          "width": 340,
+          "height": 72,
+          "multiline": "automatic",
+          "wordwrap": "normal"
+        },
+        "lblOwner": {
+          "type": "text",
+          "top": 172,
+          "left": 20,
+          "width": 90,
+          "height": 20,
+          "verticalAlign": "middle",
+          "text": ":xliff:Field_Owner"
+        },
+        "inpOwner": {
+          "type": "input",
+          "dataSource": "Form.entity.owner",
+          "dataSourceTypeHint": "text",
+          "top": 170,
+          "left": 120,
+          "width": 160,
+          "height": 24
+        },
+        "lblManager": {
+          "type": "text",
+          "top": 172,
+          "left": 300,
+          "width": 60,
+          "height": 20,
+          "verticalAlign": "middle",
+          "text": ":xliff:Field_Manager"
+        },
+        "inpManager": {
+          "type": "input",
+          "dataSource": "Form.entity.manager",
+          "dataSourceTypeHint": "text",
+          "top": 170,
+          "left": 370,
+          "width": 90,
+          "height": 24
+        },
+        "btnCancel": {
+          "type": "button",
+          "top": 276,
+          "left": 240,
+          "width": 110,
+          "height": 28,
+          "text": ":xliff:Button_Cancel",
+          "action": "cancel"
+        },
+        "btnAccept": {
+          "type": "button",
+          "top": 276,
+          "left": 350,
+          "width": 110,
+          "height": 28,
+          "text": ":xliff:Button_Accept",
+          "style": "regular",
+          "defaultButton": true,
+          "action": "accept"
+        },
+        "titleText": {
+          "type": "text",
+          "class": "header",
+          "top": 14,
+          "left": 20,
+          "width": 300,
+          "height": 24,
+          "text": ":xliff:Title_CorrectiveAction"
+        }
+      }
+    }
+  ]
 }

@@ -4,7 +4,7 @@ If (FORM Event.code=On Clicked)
 	var $title : Text
 	var $left; $top; $right; $bottom : Integer
 
-	$title:="モニタリング・改善措置記録"
+	$title:=Localized string("Title_Monitoring")
 	ARRAY LONGINT($windows; 0)
 	WINDOW LIST($windows)
 	var $i : Integer

@@ -7,7 +7,7 @@ var $window : Integer
 var $status : Object
 
 If (Form.currentRecord=Null)
-	ALERT("記録を選択してください。")
+	ALERT(Localized string("Alert_SelectRecord"))
 	return
 End if
 
@@ -24,6 +24,6 @@ If ($form.accepted)
 	If ($status.success)
 		LoadMonitoring(Form.searchText)
 	Else
-		ALERT("保存に失敗しました: "+$status.errors[0].message)
+		ALERT(Localized string("Alert_SaveFailed")+$status.errors[0].message)
 	End if
 End if

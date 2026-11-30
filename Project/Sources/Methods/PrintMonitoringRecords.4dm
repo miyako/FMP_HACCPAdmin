@@ -13,7 +13,7 @@ var $selection : cs.MonitoringRecordsSelection
 
 $selection:=Form.records
 If ($selection=Null) || ($selection.length=0)
-	ALERT("印刷する記録がありません。")
+	ALERT(Localized string("Alert_NoRecords"))
 	return
 End if
 
