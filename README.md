@@ -91,6 +91,13 @@ A 4D port of the Claris FileMaker sample app "HACCP管理" (HACCP administration
 * `Project/Sources/Methods/StampAudit.4dm` -- created/updated stamping
 * `Project/Sources/TableForms/4/Print/form.4DForm` -- the A4 report layout
 
+### Printing
+
+The 印刷(PDF) button writes a PDF per monitoring record with the `Print` table form. Two details keep it working:
+
+* The form declares `markerHeader: 0` / `markerBody: 842` (print-area markers). Without them the detail area has zero height and every print path (`PRINT SELECTION`, `Print form`, 4D's bundled `print_form_to_file`) silently emits blank pages -- `Print form` returning 0 is the tell.
+* `PRINT SELECTION(…; *)` suppresses the print dialog because the PDF destination is already set with `SET PRINT OPTION(Destination option; 3; path)`; the destination must be set *before* `OPEN PRINTING JOB`, and since 20 R4 the spooler writes the file asynchronously after `CLOSE PRINTING JOB`, so the method waits for it to appear.
+
 ### Rebuilding the data
 
 Delete the `Data/` folder and relaunch: `GenerateSampleData` re-seeds an empty data file and does nothing when data already exists. The sample data language is Japanese only.

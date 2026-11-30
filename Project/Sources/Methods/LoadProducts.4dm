@@ -15,4 +15,4 @@ End if
 
 Form.products:=$selection.orderBy("productNo")
 Form.currentProduct:=Null
-Form.statusText:=String($selection.length)+"件"
+Form.statusText:=Replace string(Localized string("Status_Count"); "{1}"; String($selection.length))

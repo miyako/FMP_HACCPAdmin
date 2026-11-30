@@ -22,6 +22,10 @@
 				<source>Products: {1} / HACCP rows: {2} / Records: {3}</source>
 				<target>製品: {1}件 / HACCP情報: {2}件 / 記録: {3}件</target>
 			</trans-unit>
+			<trans-unit id="Status_Count" resname="Status_Count">
+				<source>{1} records</source>
+				<target>{1}件</target>
+			</trans-unit>
 			<trans-unit id="Button_Go" resname="Button_Go">
 				<source>Go &gt;</source>
 				<target>Go &gt;</target>

@@ -36,6 +36,12 @@
       "Produits : {1} / Lignes HACCP : {2} / Enregistrements : {3}"
     ],
     [
+      "Status_Count",
+      "{1} records",
+      "{1}件",
+      "{1} enregistrements"
+    ],
+    [
       "Button_Go",
       "Go >",
       "Go >",

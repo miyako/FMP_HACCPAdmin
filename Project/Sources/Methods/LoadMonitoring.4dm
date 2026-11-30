@@ -15,4 +15,4 @@ End if
 
 Form.records:=$selection.orderBy("recordDate desc")
 Form.currentRecord:=Null
-Form.statusText:=String($selection.length)+"件"
+Form.statusText:=Replace string(Localized string("Status_Count"); "{1}"; String($selection.length))
