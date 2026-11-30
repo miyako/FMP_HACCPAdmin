@@ -1,4 +1,4 @@
-![version](https://img.shields.io/badge/version-21.2%20LTS-E23089)
+![version](https://img.shields.io/badge/version-21.2%20LTS-3B69E9)
 ![platform](https://img.shields.io/static/v1?label=platform&message=mac-arm&color=blue)
 
 # FMP_HACCPAdmin
