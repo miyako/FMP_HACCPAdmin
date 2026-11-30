@@ -97,7 +97,7 @@ Delete the `Data/` folder and relaunch: `GenerateSampleData` re-seeds an empty d
 
 ### Known limitations
 
-* The 印刷(PDF) report path is implemented per the 4D documentation and compiles and runs, but the print layer of the porting host returned empty PDF pages for every form (including 4D's own bundled `print_form_to_file`), so the rendered output could not be verified here.
+* Each monitoring record prints as a full A4 page; a record whose deviation/action text is long continues onto an extra page.
 
 ---
 
@@ -134,6 +134,7 @@ Ported from the Claris FileMaker sample "HACCP管理" (hdi2/0144). Mapping decis
 ![HACCP info detail with corrective actions](docs/images/haccpinfo-data.png)
 ![Monitoring list](docs/images/monitoringlist.png)
 ![Monitoring detail](docs/images/monitoringdetail-data.png)
+![Printed monitoring report](docs/images/print-report.png)
 
 The UI also runs in English and French (chosen from the OS language at startup):
 

@@ -4,9 +4,10 @@
 //	PrintMonitoringRecords($pdfPath)
 //
 // Prints the entity selection currently loaded in the list form.
-// Note: verified to compile and run; the print layer of this test host
-// produced empty PDF pages for every form (including 4D's own bundled
-// print_form_to_file), so the rendered output could not be verified here.
+// The table form "Print" must declare detail-area markers (markerHeader /
+// markerBody): without them the detail area has zero height and the print
+// engine emits blank pages. PRINT SELECTION(*) suppresses the print dialog
+// and uses the PDF destination set above.
 #DECLARE($pdfPath : Text)
 
 var $selection : cs.MonitoringRecordsSelection
@@ -23,10 +24,11 @@ SET PRINT OPTION(Destination option; 3; $pdfPath)
 SET PRINT OPTION(Orientation option; 1)
 FORM SET OUTPUT([MonitoringRecords]; "Print")
 OPEN PRINTING JOB
-PRINT SELECTION([MonitoringRecords]; >)
+PRINT SELECTION([MonitoringRecords]; *)
 CLOSE PRINTING JOB
 
-// printing jobs are non-blocking since v20 R4: give the spooler a moment
+// printing jobs are non-blocking since v20 R4: wait until the spooler has
+// actually written the file (it appears asynchronously after CLOSE PRINTING JOB)
 var $pdfFile : 4D.File
 var $same; $size : Integer
 $pdfFile:=File($pdfPath)
