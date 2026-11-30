@@ -29,9 +29,11 @@ CLOSE PRINTING JOB
 
 // printing jobs are non-blocking since v20 R4: wait until the spooler has
 // actually written the file (it appears asynchronously after CLOSE PRINTING JOB)
+// $pdfPath comes from Document (Create document), which is a platform path:
+// File() defaults to fk posix path, so the path type must be declared.
 var $pdfFile : 4D.File
 var $same; $size : Integer
-$pdfFile:=File($pdfPath)
+$pdfFile:=File($pdfPath; fk platform path)
 $same:=0
 While ($same<10)
 	$size:=$pdfFile.size
